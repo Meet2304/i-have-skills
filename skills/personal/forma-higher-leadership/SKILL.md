@@ -1,6 +1,6 @@
 ---
 name: forma-higher-leadership
-description: Fill the "Higher Leadership" tab of the Forma customer-discovery sheet from an interview transcript with a senior leader: founder, CEO, COO, CTO, president, partner, VP, or anyone who sets company-wide direction. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with a senior leader is uploaded or shared, or when asked to log, fill in, or summarize a senior leader interview into the discovery sheet.
+description: 'Fill the "Higher Leadership" tab of the Forma customer-discovery sheet from an interview transcript with a senior leader: founder, CEO, COO, CTO, president, partner, VP, or anyone who sets company-wide direction. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with a senior leader is uploaded or shared, or when asked to log, fill in, or summarize a senior leader interview into the discovery sheet.'
 ---
 
 # Forma - Higher Leadership

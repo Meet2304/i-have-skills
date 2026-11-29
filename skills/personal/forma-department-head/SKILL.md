@@ -1,6 +1,6 @@
 ---
 name: forma-department-head
-description: Fill the "Department Heads" tab of the Forma customer-discovery sheet from an interview transcript with a department head: director, head of a function, or manager who owns a department's people, budget, or processes. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with a department head is uploaded or shared, or when asked to log, fill in, or summarize a department head interview into the discovery sheet.
+description: 'Fill the "Department Heads" tab of the Forma customer-discovery sheet from an interview transcript with a department head: director, head of a function, or manager who owns a department''s people, budget, or processes. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with a department head is uploaded or shared, or when asked to log, fill in, or summarize a department head interview into the discovery sheet.'
 ---
 
 # Forma - Department Head

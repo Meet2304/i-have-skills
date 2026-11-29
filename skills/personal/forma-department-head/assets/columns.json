@@ -1,0 +1,108 @@
+{
+  "tab": "Department Heads",
+  "header_rows": [
+    1,
+    2
+  ],
+  "first_data_row": 3,
+  "name_column": "A",
+  "notes_column": "T",
+  "snapshot_date": "2026-11-29",
+  "columns": [
+    {
+      "col": "B",
+      "group": "Department Structure",
+      "question": "What does you day to day look like?"
+    },
+    {
+      "col": "C",
+      "group": "Department Structure",
+      "question": "How is the department structured?"
+    },
+    {
+      "col": "D",
+      "group": "Department Structure",
+      "question": "When something fails, who is accountable, and what are the consequences?"
+    },
+    {
+      "col": "E",
+      "group": "Department Structure",
+      "question": "What was the last such failure and how often does it happen?"
+    },
+    {
+      "col": "F",
+      "group": "Department Structure",
+      "question": "Which teams do you communicate with?"
+    },
+    {
+      "col": "G",
+      "group": "Decision Making",
+      "question": "What kind of decisions do you make on a daily basis?"
+    },
+    {
+      "col": "H",
+      "group": "Decision Making",
+      "question": "What data you you use to drive decisions?"
+    },
+    {
+      "col": "I",
+      "group": "Decision Making",
+      "question": "Which piece of information do you wish you had?"
+    },
+    {
+      "col": "J",
+      "group": "Decision Making",
+      "question": "How do you measure whether the team is doing well?"
+    },
+    {
+      "col": "K",
+      "group": "Decision Making",
+      "question": "Which tools do you use?"
+    },
+    {
+      "col": "L",
+      "group": "Automations",
+      "question": "What kind of automations exist in the department today?"
+    },
+    {
+      "col": "M",
+      "group": "Automations",
+      "question": "What are the future plans for automations?"
+    },
+    {
+      "col": "N",
+      "group": "AI",
+      "question": "How does the department and employees use AI today?"
+    },
+    {
+      "col": "O",
+      "group": "AI",
+      "question": "If you could have a team execute your job, what would that look like?"
+    },
+    {
+      "col": "P",
+      "group": "AI",
+      "question": "How would you define success for an AI?"
+    },
+    {
+      "col": "Q",
+      "group": "Budgets",
+      "question": "What’s the current allocation for AI?"
+    },
+    {
+      "col": "R",
+      "group": "Budgets",
+      "question": "Who approves that spend?"
+    },
+    {
+      "col": "S",
+      "group": "Company specific questions",
+      "question": "Are there any menial tasks?"
+    },
+    {
+      "col": "T",
+      "group": "",
+      "question": "Other Notes"
+    }
+  ]
+}

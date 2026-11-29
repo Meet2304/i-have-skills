@@ -1,0 +1,83 @@
+{
+  "tab": "Employee",
+  "header_rows": [
+    1,
+    2
+  ],
+  "first_data_row": 3,
+  "name_column": "A",
+  "notes_column": "O",
+  "snapshot_date": "2026-11-29",
+  "columns": [
+    {
+      "col": "B",
+      "group": "Role & Work",
+      "question": "What does you day to day look like?"
+    },
+    {
+      "col": "C",
+      "group": "Role & Work",
+      "question": "Who do they report to?"
+    },
+    {
+      "col": "D",
+      "group": "Role & Work",
+      "question": "What guides your judgement when taking decisions?"
+    },
+    {
+      "col": "E",
+      "group": "Role & Work",
+      "question": "How do you track progress / define success?"
+    },
+    {
+      "col": "F",
+      "group": "Role & Work",
+      "question": "What happens when something fails?"
+    },
+    {
+      "col": "G",
+      "group": "Role & Work",
+      "question": "Who do they ask for help when something goes wrong?"
+    },
+    {
+      "col": "H",
+      "group": "Role & Work",
+      "question": "Which tools do you use?"
+    },
+    {
+      "col": "I",
+      "group": "Role & Work",
+      "question": "Which teams do you communicate with?"
+    },
+    {
+      "col": "J",
+      "group": "AI & Automation",
+      "question": "Have you automated any part of your day to day?"
+    },
+    {
+      "col": "K",
+      "group": "AI & Automation",
+      "question": "How do you use AI?"
+    },
+    {
+      "col": "L",
+      "group": "AI & Automation",
+      "question": "How would you define success for an AI?"
+    },
+    {
+      "col": "M",
+      "group": "AI & Automation",
+      "question": "If you could have a team execute your job, what would that look like?"
+    },
+    {
+      "col": "N",
+      "group": "Company specific questions",
+      "question": "Are there any menial tasks?"
+    },
+    {
+      "col": "O",
+      "group": "",
+      "question": "Other Notes"
+    }
+  ]
+}

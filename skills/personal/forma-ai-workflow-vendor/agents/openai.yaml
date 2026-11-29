@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma - AI Workflow Vendor"
+  short_description: "Log an AI workflow vendor interview into the Forma sheet"
+  default_prompt: "Use $forma-ai-workflow-vendor to fill the Companies that sell AI worflows tab from this interview transcript."

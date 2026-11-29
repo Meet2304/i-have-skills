@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma - Department Head"
+  short_description: "Log a department head interview into the Forma sheet"
+  default_prompt: "Use $forma-department-head to fill the Department Heads tab from this interview transcript."

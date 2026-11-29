@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma - Employee"
+  short_description: "Log an employee interview into the Forma sheet"
+  default_prompt: "Use $forma-employee to fill the Employee tab from this interview transcript."

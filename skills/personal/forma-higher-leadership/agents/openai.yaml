@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma - Higher Leadership"
+  short_description: "Log a senior leader interview into the Forma sheet"
+  default_prompt: "Use $forma-higher-leadership to fill the Higher Leadership tab from this interview transcript."

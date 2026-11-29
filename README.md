@@ -65,3 +65,7 @@ The repository structure is ready. Skills and harness adapters will be added as 
 | [docker-compose-workshop](skills/community/docker-compose-workshop/) | [14-848 Cloud Infrastructure](https://github.com/14-848-Cloud-Infrastructure/docker-compose) | Docker Compose fundamentals through a WordPress/MySQL lab |
 | [google-resume-review](skills/personal/google-resume-review/) | Meet Bhatt | Workshop-informed technical resume review with evidence-gathering questions |
 | [changelog-release](skills/personal/changelog-release/) | Meet Bhatt / [Project Linea](https://github.com/Meet2304/Project-Linea) | Add and verify Linea changelog release sections |
+| [forma-higher-leadership](skills/personal/forma-higher-leadership/) | Meet Bhatt / Forma | Turn a senior leader interview transcript into bullet answers on the `Higher Leadership` tab of the Forma discovery sheet |
+| [forma-department-head](skills/personal/forma-department-head/) | Meet Bhatt / Forma | Turn a department head interview transcript into bullet answers on the `Department Heads` tab of the Forma discovery sheet |
+| [forma-employee](skills/personal/forma-employee/) | Meet Bhatt / Forma | Turn an employee interview transcript into bullet answers on the `Employee` tab of the Forma discovery sheet |
+| [forma-ai-workflow-vendor](skills/personal/forma-ai-workflow-vendor/) | Meet Bhatt / Forma | Turn an AI workflow vendor interview transcript into bullet answers on the `Companies that sell AI worflows` tab of the Forma discovery sheet |

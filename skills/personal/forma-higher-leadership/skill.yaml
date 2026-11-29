@@ -1,0 +1,21 @@
+schema_version: 1
+id: forma-higher-leadership
+name: Forma - Higher Leadership
+description: Fill the Forma discovery sheet's Higher Leadership tab from a senior leader interview transcript.
+origin: personal
+authors:
+  - name: Meet Bhatt
+license: UNLICENSED
+source:
+  type: question-sheet
+  note: Questions copied from the Forma | Question Ideation Google Sheet on 2026-11-29.
+compatibility:
+  standard: agent-skills
+  harnesses:
+    - claude-code
+    - codex
+tags:
+  - forma
+  - customer-discovery
+  - interviews
+  - google-sheets

@@ -1,0 +1,98 @@
+{
+  "tab": "Companies that sell AI worflows",
+  "header_rows": [
+    1,
+    2
+  ],
+  "first_data_row": 3,
+  "name_column": "A",
+  "notes_column": "R",
+  "snapshot_date": "2026-11-29",
+  "columns": [
+    {
+      "col": "B",
+      "group": "Clients",
+      "question": "Who are the clients? (industry and size)"
+    },
+    {
+      "col": "C",
+      "group": "Clients",
+      "question": "What do they automate most often? (job and department)"
+    },
+    {
+      "col": "D",
+      "group": "Clients",
+      "question": "What do they refuse to automate?"
+    },
+    {
+      "col": "E",
+      "group": "Clients",
+      "question": "What has their experience been before asking for external help?"
+    },
+    {
+      "col": "F",
+      "group": "Clients",
+      "question": "What is a frequent failure?"
+    },
+    {
+      "col": "G",
+      "group": "Clients",
+      "question": "How do you evaluate progress and success?"
+    },
+    {
+      "col": "H",
+      "group": "Clients",
+      "question": "Have you said “no” to any projects and why?"
+    },
+    {
+      "col": "I",
+      "group": "Internal Workflow",
+      "question": "What tools do they use internally?"
+    },
+    {
+      "col": "J",
+      "group": "Internal Workflow",
+      "question": "What are the automation infrastructure that they have in place today?"
+    },
+    {
+      "col": "K",
+      "group": "Internal Workflow",
+      "question": "How do they use AI?"
+    },
+    {
+      "col": "L",
+      "group": "Internal Workflow",
+      "question": "How would you define success for an AI?"
+    },
+    {
+      "col": "M",
+      "group": "Internal Workflow",
+      "question": "If you could have a team execute your job, what would that look like?"
+    },
+    {
+      "col": "N",
+      "group": "Internal Workflow",
+      "question": "What does team work look like for them?"
+    },
+    {
+      "col": "O",
+      "group": "Communication",
+      "question": "Which department reaches out to you?"
+    },
+    {
+      "col": "P",
+      "group": "Communication",
+      "question": "What’s the process of understanding the job that’s being automated?"
+    },
+    {
+      "col": "Q",
+      "group": "Money",
+      "question": "How do budgets factor in their workflows and projects?"
+    },
+    {
+      "col": "R",
+      "group": "",
+      "question": "Other Notes"
+    }
+  ]
+}

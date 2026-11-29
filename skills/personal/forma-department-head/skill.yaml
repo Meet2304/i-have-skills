@@ -1,0 +1,21 @@
+schema_version: 1
+id: forma-department-head
+name: Forma - Department Head
+description: Fill the Forma discovery sheet's Department Heads tab from a department head interview transcript.
+origin: personal
+authors:
+  - name: Meet Bhatt
+license: UNLICENSED
+source:
+  type: question-sheet
+  note: Questions copied from the Forma | Question Ideation Google Sheet on 2026-11-29.
+compatibility:
+  standard: agent-skills
+  harnesses:
+    - claude-code
+    - codex
+tags:
+  - forma
+  - customer-discovery
+  - interviews
+  - google-sheets

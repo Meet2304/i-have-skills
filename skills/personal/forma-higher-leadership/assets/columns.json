@@ -1,0 +1,103 @@
+{
+  "tab": "Higher Leadership",
+  "header_rows": [
+    1,
+    2
+  ],
+  "first_data_row": 3,
+  "name_column": "A",
+  "notes_column": "S",
+  "snapshot_date": "2026-11-29",
+  "columns": [
+    {
+      "col": "B",
+      "group": "Company Structure",
+      "question": "What does you day to day look like?"
+    },
+    {
+      "col": "C",
+      "group": "Company Structure",
+      "question": "How is the company structured?"
+    },
+    {
+      "col": "D",
+      "group": "Company Structure",
+      "question": "When something fails, who is accountable, and what are the consequences?"
+    },
+    {
+      "col": "E",
+      "group": "Company Structure",
+      "question": "What was the last such failure and how often does it happen?"
+    },
+    {
+      "col": "F",
+      "group": "Decision Making",
+      "question": "What kind of decisions do you make on a daily basis?"
+    },
+    {
+      "col": "G",
+      "group": "Decision Making",
+      "question": "What data you you use to drive decisions?"
+    },
+    {
+      "col": "H",
+      "group": "Decision Making",
+      "question": "Which piece of information do you wish you had?"
+    },
+    {
+      "col": "I",
+      "group": "Decision Making",
+      "question": "How do you measure whether the team is doing well?"
+    },
+    {
+      "col": "J",
+      "group": "Decision Making",
+      "question": "Which tools do you use?"
+    },
+    {
+      "col": "K",
+      "group": "Automations",
+      "question": "What kind of automations exist in the company today?"
+    },
+    {
+      "col": "L",
+      "group": "Automations",
+      "question": "What are the future plans for automations?"
+    },
+    {
+      "col": "M",
+      "group": "AI",
+      "question": "How does the company and employees use AI today?"
+    },
+    {
+      "col": "N",
+      "group": "AI",
+      "question": "If you could have a team execute your job, what would that look like?"
+    },
+    {
+      "col": "O",
+      "group": "AI",
+      "question": "How would you define success for an AI?"
+    },
+    {
+      "col": "P",
+      "group": "Budgets",
+      "question": "What’s the current allocation for AI?"
+    },
+    {
+      "col": "Q",
+      "group": "Budgets",
+      "question": "Who approves that spend?"
+    },
+    {
+      "col": "R",
+      "group": "Company specific questions",
+      "question": "Are there any menial tasks?"
+    },
+    {
+      "col": "S",
+      "group": "",
+      "question": "Other Notes"
+    }
+  ]
+}

@@ -41,3 +41,35 @@ skills:
       revision: 62c63be1686fee7fb850cc478d50a5c477a35a92
       path: .claude/skills/changelog-release
     license: MIT
+  - id: forma-higher-leadership
+    path: skills/personal/forma-higher-leadership
+    origin: personal
+    description: Fill the Forma discovery sheet's Higher Leadership tab from a senior leader interview transcript.
+    source:
+      type: question-sheet
+      revision: 2026-11-29
+    license: UNLICENSED
+  - id: forma-department-head
+    path: skills/personal/forma-department-head
+    origin: personal
+    description: Fill the Forma discovery sheet's Department Heads tab from a department head interview transcript.
+    source:
+      type: question-sheet
+      revision: 2026-11-29
+    license: UNLICENSED
+  - id: forma-employee
+    path: skills/personal/forma-employee
+    origin: personal
+    description: Fill the Forma discovery sheet's Employee tab from an employee interview transcript.
+    source:
+      type: question-sheet
+      revision: 2026-11-29
+    license: UNLICENSED
+  - id: forma-ai-workflow-vendor
+    path: skills/personal/forma-ai-workflow-vendor
+    origin: personal
+    description: Fill the Forma discovery sheet's Companies that sell AI worflows tab from an AI workflow vendor interview transcript.
+    source:
+      type: question-sheet
+      revision: 2026-11-29
+    license: UNLICENSED

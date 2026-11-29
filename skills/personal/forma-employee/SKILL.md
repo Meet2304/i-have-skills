@@ -1,6 +1,6 @@
 ---
 name: forma-employee
-description: Fill the "Employee" tab of the Forma customer-discovery sheet from an interview transcript with an individual contributor: an employee who does the day-to-day work and does not own a department. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with an employee is uploaded or shared, or when asked to log, fill in, or summarize an employee interview into the discovery sheet.
+description: 'Fill the "Employee" tab of the Forma customer-discovery sheet from an interview transcript with an individual contributor: an employee who does the day-to-day work and does not own a department. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with an employee is uploaded or shared, or when asked to log, fill in, or summarize an employee interview into the discovery sheet.'
 ---
 
 # Forma - Employee

@@ -1,6 +1,6 @@
 ---
 name: forma-ai-workflow-vendor
-description: Fill the "Companies that sell AI worflows" tab of the Forma customer-discovery sheet from an interview transcript with someone at a company that sells AI workflows or automation services to other businesses: agency, consultancy, systems integrator, or automation vendor. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with an AI workflow vendor is uploaded or shared, or when asked to log, fill in, or summarize an AI workflow vendor interview into the discovery sheet.
+description: 'Fill the "Companies that sell AI worflows" tab of the Forma customer-discovery sheet from an interview transcript with someone at a company that sells AI workflows or automation services to other businesses: agency, consultancy, systems integrator, or automation vendor. Answers every question column with short bullets taken only from what the interviewee said, puts "-" where a question went unanswered, and puts other useful points in Other Notes. Use when a Forma interview transcript with an AI workflow vendor is uploaded or shared, or when asked to log, fill in, or summarize an AI workflow vendor interview into the discovery sheet.'
 ---
 
 # Forma - AI Workflow Vendor

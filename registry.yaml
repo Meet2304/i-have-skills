@@ -68,7 +68,7 @@ skills:
   - id: forma-ai-workflow-vendor
     path: skills/personal/forma-ai-workflow-vendor
     origin: personal
-    description: Fill the Forma discovery sheet's Companies that sell AI worflows tab from an AI workflow vendor interview transcript.
+    description: Fill the Forma discovery sheet's Companies that sell AI worflows to companies tab from an AI workflow vendor interview transcript.
     source:
       type: question-sheet
       revision: 2026-11-29

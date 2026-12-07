@@ -1,6 +1,6 @@
 # Higher Leadership tab: question map
 
-Snapshot of row 2 of the `Higher Leadership` tab, taken 2026-11-29. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
+Snapshot of row 2 of the `Higher Leadership` tab, taken 2026-11-29 and checked against the live sheet on 2026-12-06. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
 
 - Row 1: question groups (merged cells). Row 2: questions. Row 3 and down: one interviewee per row.
 - Column A (`People`): interviewee name. Column S: `Other Notes`.
@@ -25,4 +25,4 @@ Snapshot of row 2 of the `Higher Leadership` tab, taken 2026-11-29. The live she
 | P | Budgets | What’s the current allocation for AI? | Budget amount or range, share of spend, which budget it sits in, trend. | - |
 | Q | Budgets | Who approves that spend? | Who signs off, the approval process, thresholds, how long approval takes. | - |
 | R | Company specific questions | Are there any menial tasks? | Repetitive or low-value tasks, who does them, how often, time spent. | Their general routine -> B |
-| S | - | Other Notes | See the Other Notes section of SKILL.md. | - |
+| S | - | Other Notes | Everything else worth keeping: meta notes, interview conditions, context, pains, signals, leads, and questions they asked us. See the Other Notes section of SKILL.md. | - |

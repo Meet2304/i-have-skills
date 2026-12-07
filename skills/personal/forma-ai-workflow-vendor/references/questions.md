@@ -1,6 +1,6 @@
-# Companies that sell AI worflows tab: question map
+# Companies that sell AI worflows to companies tab: question map
 
-Snapshot of row 2 of the `Companies that sell AI worflows` tab, taken 2026-11-29. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
+Snapshot of row 2 of the `Companies that sell AI worflows to companies` tab, taken 2026-11-29 and checked against the live sheet on 2026-12-06. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
 
 - Row 1: question groups (merged cells). Row 2: questions. Row 3 and down: one interviewee per row.
 - Column A (`People`): interviewee name. Column R: `Other Notes`.
@@ -24,4 +24,4 @@ Snapshot of row 2 of the `Companies that sell AI worflows` tab, taken 2026-11-29
 | O | Communication | Which department reaches out to you? | Which client department starts the engagement and the buyer's title. | - |
 | P | Communication | What’s the process of understanding the job that’s being automated? | Discovery steps: interviews, shadowing, process mapping, documents, duration. | - |
 | Q | Money | How do budgets factor in their workflows and projects? | Budget sizes, pricing model, who pays, how budget shapes scope. | - |
-| R | - | Other Notes | See the Other Notes section of SKILL.md. | - |
+| R | - | Other Notes | Everything else worth keeping: meta notes, interview conditions, context, pains, signals, leads, and questions they asked us. See the Other Notes section of SKILL.md. | - |

@@ -1,14 +1,14 @@
 schema_version: 1
 id: forma-ai-workflow-vendor
 name: Forma - AI Workflow Vendor
-description: Fill the Forma discovery sheet's Companies that sell AI worflows tab from an AI workflow vendor interview transcript.
+description: Fill the Forma discovery sheet's Companies that sell AI worflows to companies tab from an AI workflow vendor interview transcript.
 origin: personal
 authors:
   - name: Meet Bhatt
 license: UNLICENSED
 source:
   type: question-sheet
-  note: Questions copied from the Forma | Question Ideation Google Sheet on 2026-11-29.
+  note: Questions copied from the Forma Customer Discovery Google Sheet (formerly Forma | Question Ideation) on 2026-11-29, rechecked 2026-12-06. Cell format matched to the team's finished rows on 2026-12-06.
 compatibility:
   standard: agent-skills
   harnesses:

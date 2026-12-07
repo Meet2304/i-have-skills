@@ -1,5 +1,5 @@
 {
-  "tab": "Companies that sell AI worflows",
+  "tab": "Companies that sell AI worflows to companies",
   "header_rows": [
     1,
     2
@@ -7,7 +7,7 @@
   "first_data_row": 3,
   "name_column": "A",
   "notes_column": "R",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-12-06",
   "columns": [
     {
       "col": "B",

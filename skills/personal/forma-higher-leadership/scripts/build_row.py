@@ -9,7 +9,7 @@ answers.json:
     "interviewee": "Full Name",
     "cells": {
       "B": ["first bullet", "second bullet"],
-      "C": [],                       # no answer -> "-"
+      "C": [],                       # no answer -> "- not covered"
       ...                            # one key per question column, plus Other Notes
     }
   }
@@ -19,6 +19,8 @@ Writes, in --out-dir (default: current directory):
   update.json  {"range": "'Tab'!B<row>:<last><row>", "values": [[...]]}  for a Sheets values write
   row.csv      the same cells as one CSV row, for File > Import > "Replace data at selected cell"
   review.md    question / answer table for the user to review
+Every bullet is lowercased, given a "- " marker, and stripped of a trailing full stop,
+to match the team's house format in the sheet.
 Prints a summary and any warnings. Exits 1 if a column is missing or unknown.
 """
 import argparse
@@ -28,9 +30,10 @@ import re
 import sys
 from pathlib import Path
 
-BULLET = "• "  # "• "
-DASH = "-"
-MAX_WORDS = 15
+BULLET = "- "
+NOT_COVERED = "not covered"
+EMPTY_MARKERS = ("", "-", "–", "—", NOT_COVERED)
+MAX_WORDS = 25
 LEAD_MARKERS = re.compile(r"^\s*(?:[•‣◦⁃∙*\-–—]|\d+[.)])\s*")
 FORMULA_START = ("=", "+", "-", "@")
 
@@ -45,25 +48,24 @@ def clean_bullet(text, col, warnings):
     if not isinstance(text, str):
         raise ValueError(f"{col}: bullet is not a string: {text!r}")
     t = " ".join(text.split())  # collapse newlines and runs of spaces
-    t = LEAD_MARKERS.sub("", t).strip()
+    t = LEAD_MARKERS.sub("", t).strip().lower()
     if t.endswith(".") and not t.endswith("..."):
         t = t[:-1].rstrip()
     if not t:
         return None
     words = len(t.split())
     if words > MAX_WORDS:
-        warnings.append(f"{col}: {words} words, shorten if possible: {t[:70]}...")
-    if re.search(r"[a-z]\. [A-Z]", t):
-        warnings.append(f"{col}: looks like more than one sentence, split it: {t[:70]}...")
+        warnings.append(f"{col}: {words} words, split into one fact per bullet if possible: {t[:70]}...")
     return t
 
 
 def cell_text(bullets):
-    return DASH if not bullets else "\n".join(BULLET + b for b in bullets)
+    return BULLET + NOT_COVERED if not bullets else "\n".join(BULLET + b for b in bullets)
 
 
 def sheet_safe(value):
     # Sheets parses written text like the UI: a leading = + - @ can become a formula.
+    # Every cell starts with "- ", so every value gets the apostrophe; Sheets hides it.
     return "'" + value if value.startswith(FORMULA_START) else value
 
 
@@ -103,7 +105,7 @@ def main():
     for c in letters:
         raw = cells.get(c, [])
         if isinstance(raw, str):
-            raw = [] if raw.strip() in ("", DASH, "–", "—") else [raw]
+            raw = [] if raw.strip().lower() in EMPTY_MARKERS else [raw]
         bullets = []
         for item in raw:
             try:
@@ -111,7 +113,7 @@ def main():
             except ValueError as e:
                 errors.append(str(e))
                 continue
-            if b and b not in (DASH, "–", "—"):
+            if b and b not in EMPTY_MARKERS:
                 if b in bullets:
                     warnings.append(f"{c}: duplicate bullet removed: {b[:60]}")
                     continue
@@ -154,7 +156,7 @@ def main():
     dashes = [c["col"] for c in question_cols if not built[c["col"]]]
     print(f"Tab: {spec['tab']}  Interviewee: {name}  Range: {rng}")
     print(f"Answered: {len(answered)}/{len(question_cols)} questions")
-    print("Dash (no answer): " + (", ".join(dashes) if dashes else "none"))
+    print("Not covered: " + (", ".join(dashes) if dashes else "none"))
     print(f"Other Notes bullets: {len(built[spec['notes_column']])}")
     print(f"Wrote: {out / 'update.json'}, {out / 'row.csv'}, {out / 'review.md'}")
     for w in warnings:

@@ -1,6 +1,6 @@
 # Employee tab: question map
 
-Snapshot of row 2 of the `Employee` tab, taken 2026-11-29. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
+Snapshot of row 2 of the `Employee` tab, taken 2026-11-29 and checked against the live sheet on 2026-12-06. The live sheet wins if it differs; see step 2 of the workflow in SKILL.md.
 
 - Row 1: question groups (merged cells). Row 2: questions. Row 3 and down: one interviewee per row.
 - Column A (`People`): interviewee name. Column O: `Other Notes`.
@@ -21,4 +21,4 @@ Snapshot of row 2 of the `Employee` tab, taken 2026-11-29. The live sheet wins i
 | L | AI & Automation | How would you define success for an AI? | Success criteria, metrics, accuracy or trust bar, ROI expectations, deal-breakers. | - |
 | M | AI & Automation | If you could have a team execute your job, what would that look like? | Tasks they would hand off, the roles in that team, what they would keep, and why. | Low-value chores -> N |
 | N | Company specific questions | Are there any menial tasks? | Repetitive or low-value tasks, who does them, how often, time spent. | Their general routine -> B |
-| O | - | Other Notes | See the Other Notes section of SKILL.md. | - |
+| O | - | Other Notes | Everything else worth keeping: meta notes, interview conditions, context, pains, signals, leads, and questions they asked us. See the Other Notes section of SKILL.md. | - |
